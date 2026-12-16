@@ -1,0 +1,3 @@
+pipecat-ai[silero,google,webrtc,runner]
+python-dotenv
+loguru
